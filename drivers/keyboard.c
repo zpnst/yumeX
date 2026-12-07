@@ -43,6 +43,9 @@ shell_input(char *input)
     } else if (strcmp(input, "MIKOLA") == 0) {
         get_mikola_information();
         kprint("\n> ");
+    } else if (strcmp(input, "TOPORKOFF") == 0) {
+        draw_TOPORKOFF_logo();
+        kprint("\n> ");
     } else if (strcmp(input, "") == 0) {
         kprint("> ");
     } else {
